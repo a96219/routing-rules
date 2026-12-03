@@ -14,3 +14,6 @@ DOMAIN-SUFFIX,bce.baidu.com
 DOMAIN,subweb.ccsub.site
 DOMAIN-SUFFIX,bcebos.com
 DOMAIN-SUFFIX,dlswbr.baidu.com
+
+# open-design.ai
+DOMAIN-SUFFIX,open-design.ai
