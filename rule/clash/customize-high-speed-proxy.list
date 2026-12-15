@@ -1,3 +1,6 @@
 # 自定义-高速规则
 # ipa.store
 DOMAIN-SUFFIX,ipa.store
+
+# open-design.ai
+DOMAIN-SUFFIX,open-design.ai
